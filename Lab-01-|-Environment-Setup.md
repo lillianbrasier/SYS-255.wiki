@@ -71,8 +71,29 @@
 # **Windows Client - wks01**
 - We need to adjust our proxmox configurations so that we're actually on the LAN segment we just created. We will do this on our wks01 VM. We can do this is the hardware section.
 
+<img width="737" height="223" alt="image" src="https://github.com/user-attachments/assets/9cd5a4c0-9b45-4349-8e2c-5df2df48e338" />
 
+<br><br>
 
+- Power on your VM. Its a windows environment so open file explorer, select 'This PC' and then 'properties'. 
+
+<img width="982" height="746" alt="image" src="https://github.com/user-attachments/assets/79ec81eb-13e4-45aa-973a-80e784b6501b" />
+
+<br><br>
+
+- Select 'rename this PC' and type wks01-yourfirstname.
+
+<img width="550" height="403" alt="image" src="https://github.com/user-attachments/assets/fdac6ca3-7707-4394-9464-919121ac1847" />
+
+- Now, create your own user account and configure the proper TCP/IP settings
+
+<img width="500" height="575" alt="image" src="https://github.com/user-attachments/assets/dc00698b-e99a-4610-82ee-b593721ffcdd" />
+
+- Navigate to the default gateway IP. We want to adjust our firewall/router setting to allow network connection. 
+
+<img width="672" height="465" alt="image" src="https://github.com/user-attachments/assets/9e17d8b1-22d7-4531-a7a5-3ca08753c2bc" />
+
+- 
 
 
 
