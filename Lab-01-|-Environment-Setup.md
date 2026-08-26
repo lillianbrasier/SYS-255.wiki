@@ -16,10 +16,10 @@
 - The VM won't know where to route our WAN/LAN traffic unless we configure it to do so. At startup our firewall/router has either missing or default network configurations for the cables we added on the hardware side. 
 
 ### Step 1: Assigning Interfaces
-- The corresponding numeric value on the hardware side (net0, net1) needs to match the configurations we assign for our LAN/WAN. For example, if we selected the WAN for net0 as our bridge then we need to ensure the configurations we set on net0 inside the VM match to create a proper route for our WAN cable. 
+The corresponding numeric value on the hardware side (net0, net1) needs to match the configurations we assign for our LAN/WAN. For example, if we selected the WAN for net0 as our bridge then we need to ensure the configurations we set on net0 inside the VM match to create a proper route for our WAN cable. 
 
-**1. Startup:**
-    - When the VM first starts up you will be asked to enter the name of the WAN and LAN. In this lab, the WAN and LAN were em0 and em1. Every OS has a different set of names it will use (e.g. Linux uses eth0). 
+- **Startup:**
+When the VM first starts up you will be asked to enter the name of the WAN and LAN. In this lab, the WAN and LAN were em0 and em1. Every OS has a different set of names it will use (e.g. Linux uses eth0). 
 
 <img width="648" height="267" alt="image" src="https://github.com/user-attachments/assets/9406c190-d58d-463a-b5ec-60a65af6d6fa" />
 <br><br>
