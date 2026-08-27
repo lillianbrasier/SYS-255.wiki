@@ -27,6 +27,7 @@
 - Start by selecting option 1, assign interfaces:
 
 <img width="760" height="327" alt="image" src="https://github.com/user-attachments/assets/30063a92-8296-42bd-b62c-4d530c3f2b3d" />
+<br><br>
 
 - You will be prompted to configure a VLAN. After, you will be able to enter the names of the WAN and LAN as shown under **Startup Prompt**.
 
@@ -42,13 +43,15 @@
 
 <img width="699" height="198" alt="image" src="https://github.com/user-attachments/assets/a6a81151-e9e3-43c3-a140-6862e6edeccc" />
 
-- Ipv4 upstream gateway: This is what our firewall/router's WAN will connect to next to route data. 
+<br><br>
+
+- **Ipv4 upstream gateway:** This is what our firewall/router's WAN will connect to next to route data. 
 
 <img width="692" height="113" alt="image" src="https://github.com/user-attachments/assets/e1679423-3b64-4b4f-bf6a-688d19cdb1e4" />
 
 <br><br>
 
-- Ipv6: When prompted to use IPv6 just select no to DHCP and 'enter' to bypass configuring a Ipv6 address for your WAN. 
+- **Ipv6:** When prompted to use IPv6 just select no to DHCP and 'enter' to bypass configuring a Ipv6 address for your WAN. 
 
 <img width="645" height="102" alt="image" src="https://github.com/user-attachments/assets/33e44a30-ac5a-4932-8756-48305f667be8" />
 
@@ -66,6 +69,8 @@
 
 <img width="705" height="272" alt="image" src="https://github.com/user-attachments/assets/6fe3617d-3d19-4758-acc5-5df02453f31a" />
 
+<br><br>
+
 - **Last step:** Don't enable or configure any other options you're prompted with.
 
 # **Windows Client - wks01**
@@ -77,26 +82,29 @@
 
 - Power on your VM. Its a windows environment so open file explorer, select 'This PC' and then 'properties'. 
 
-<img width="982" height="746" alt="image" src="https://github.com/user-attachments/assets/79ec81eb-13e4-45aa-973a-80e784b6501b" />
+<img width="682" height="446" alt="image" src="https://github.com/user-attachments/assets/79ec81eb-13e4-45aa-973a-80e784b6501b" />
 
 <br><br>
 
 - Select 'rename this PC' and type wks01-yourfirstname.
 
-<img width="550" height="403" alt="image" src="https://github.com/user-attachments/assets/fdac6ca3-7707-4394-9464-919121ac1847" />
+<img width="450" height="303" alt="image" src="https://github.com/user-attachments/assets/fdac6ca3-7707-4394-9464-919121ac1847" />
+
+<br><br>
 
 - Now, create your own user account and configure the proper TCP/IP settings
 
-<img width="500" height="575" alt="image" src="https://github.com/user-attachments/assets/dc00698b-e99a-4610-82ee-b593721ffcdd" />
+<img width="400" height="475" alt="image" src="https://github.com/user-attachments/assets/dc00698b-e99a-4610-82ee-b593721ffcdd" />
+
+<br><br>
 
 - Navigate to the default gateway IP. We want to adjust our firewall/router setting to allow network connection. 
 
-<img width="672" height="465" alt="image" src="https://github.com/user-attachments/assets/9e17d8b1-22d7-4531-a7a5-3ca08753c2bc" />
+<img width="572" height="365" alt="image" src="https://github.com/user-attachments/assets/9e17d8b1-22d7-4531-a7a5-3ca08753c2bc" />
 
-- 
+<br><br>
 
-
-
+- Once on, you can change the setting to allow traffic from private IP's which allows access to the internet. 
 
 
 
