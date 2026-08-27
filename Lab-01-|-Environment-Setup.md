@@ -104,7 +104,7 @@
 
 <br><br>
 
-- Once on, you can change the setting to allow traffic from private IP's which allows access to the internet. 
+- Now, you can change the setting to allow traffic from private IP's which allows access to the internet. 
 
 
 
