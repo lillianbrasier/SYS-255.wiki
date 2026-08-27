@@ -1,3 +1,8 @@
+# **Important concepts**
+1. **Default Gateway:** How devices know where to send traffic to other networks, or the internet. 
+2. **Hostname:** a unique name that defines a device on a network. 
+3. **DNS**: stands for domain name system and is in charge of resolving domain names to IP addresses. DNS goes through a process where a recursive resolver will ask a bunch of servers if it knows the IP for a requested domain. These servers are as follows: root hint server, TLS server, authoritative name server. 
+
 # **Setting up a middleman (firewall/router)**
 - **Purpose:** acts as a middleman between a WAN and a LAN. This in turn allows each of us to have our own separate networks and avoids issues of duplicate IP addresses between students.
 - **Structure:** This firewall/router has multiple interfaces, each with its own unique IP. From the LAN and WAN's prospective, these are default gateways. The firewall/router needs a designated route for the IP’s of both the LAN and WAN. This way, when it receives traffic from either end it will know where to route it. In a real world scenario the configured WAN interface of each student's firewall/router would most likely get plugged into a switch which is then plugged into the holder of another IP that is acting as the WAN.
