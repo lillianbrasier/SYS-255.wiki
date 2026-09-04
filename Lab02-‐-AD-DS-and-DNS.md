@@ -94,7 +94,9 @@
 - Enter the domain name and password
 
 
- 
+ # Troubleshooting
+
+- I still couldn't access resources on the web browser on my wks01 VM even after successfully creating my ADDS environment. I had to disable DNSSEC in my pfsense web configurator.  
 
 
 
