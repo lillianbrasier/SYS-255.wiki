@@ -1,10 +1,11 @@
 # Important commands
-- systemctl start {service}: starts a service in the background
-- systemctl stop {service}: stops a service that's running
-- shutdown now: shuts down the server
-- ip a: outputs all networks interfaces and their corresponding ip addresses
-- cd: changed the directory you're currently in.
-- pwd: prints the current path of your directory
+- **systemctl start {service}:** starts a service in the background
+- **systemctl stop {service}:** stops a service that's running
+- **shutdown now:** shuts down the server
+- **ip a:** outputs all networks interfaces and their corresponding ip addresses
+- **cd:** changed the directory you're currently in.
+- **pwd:** prints the current path of your directory
+- 
 
 # Getting started
 
