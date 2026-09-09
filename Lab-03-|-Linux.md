@@ -5,7 +5,6 @@
 - **ip a:** outputs all networks interfaces and their corresponding ip addresses
 - **cd:** changed the directory you're currently in.
 - **pwd:** prints the current path of your directory
-- 
 
 # Getting started
 
