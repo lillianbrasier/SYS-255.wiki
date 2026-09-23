@@ -1,7 +1,8 @@
-### Important commands
+# Important commands
 * gpupdate /force
 * gpresult /scope computer /r
 
+# Steps to complete the lab
 1. Open up Active Directory Users and Computers by clicking 'tools' in the top right corner in server manager
 2. Right click your domain then select 'new' and 'Organizational Unit'
 <img width="601" height="435" alt="image" src="https://github.com/user-attachments/assets/ba3632fb-5a46-4076-b86e-154c4d405133" />
