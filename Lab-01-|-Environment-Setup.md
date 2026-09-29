@@ -110,6 +110,10 @@
 <br><br>
 
 - Now, you can change the setting to allow traffic from private IP's which allows access to the internet. 
+1. Interfaces
+2. Click on WAN
+3. Scroll down to the Reserved Networks section
+4. Uncheck Block private networks and loopback addresses
 
 
 
