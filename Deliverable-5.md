@@ -24,4 +24,4 @@
 
 # Lab Steps
 
-Github link: 
+Github link: https://github.com/lillianbrasier/SYS-255/wiki/Lab-06-%E2%80%90-Server-Core---Remote-Administrator-Tools 
