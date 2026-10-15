@@ -16,4 +16,12 @@
 14. Double check: firewall-cmd --list-all
 15. Update system: sudo dnf update -y
 16. Install httpd: sudo dnf install httpd -y
+17. Start httpd: sudo systemctl start httpd
+18. Enable httpd: sudo systemctl enable httpd
+19. On wsk VM navigate to http://apache-server-hostname
+20. Add a new file to webpage: sudo nano /var/www/html/index.html
+21. Restart httpd: sudo systemctl restart httpd
+22. Add a php file: sudo nano /var/www/html/index.php
+23. Install realmd: sudo dnf install realmd samba samba-common oddjob oddjob-mkhomedir sssd
+24. Join the AD domain: Sudo realm join --user=your-domain-admin-username@YOURDOMAIN.LOCAL YOURDOMAIN.LOCAL
 
