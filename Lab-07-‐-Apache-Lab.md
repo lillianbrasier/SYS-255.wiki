@@ -1,12 +1,14 @@
-# Important concepts 
+# **Important concepts** 
 1. **Linux Domain Join:** The process of connecting a Linux server to a domain. 
 2. **php:** open-source, free, scripting language for a server. Used to develop web pages. 
 3. **httpd:** runs on a web server and can process HTTP/HTTPS requests.
 
+# **Steps for deliverable 8 & 9**
+Linux Domain Join steps: 23-24
+Apache installation steps: 15-18
+Firewall configuration steps: 13-14
 
-
-
-# Lab Steps for Apache lab
+# **Lab Steps for Apache lab**
 1. Sign in as champuser
 2. **Add a user:** sudo adduser username
 3. **Set a password for the user:** sudo adduser username
@@ -21,7 +23,7 @@
 12. **Restart sshd:** systemctl restart sshd
 13. **Add http and https as services to firewall:** sudo firewall-cmd --add-service=http --add-service=https --permanent
 14. **Double check:** firewall-cmd --list-all
-15. Update system: sudo dnf update -y
+15. **Update system:** sudo dnf update -y
 16. **Install httpd:** sudo dnf install httpd -y
 17. **Start httpd:** sudo systemctl start httpd
 18. **Enable httpd:** sudo systemctl enable httpd
