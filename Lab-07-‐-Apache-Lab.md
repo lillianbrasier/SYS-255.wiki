@@ -1,5 +1,12 @@
+# Important concepts 
+1. Linux Domain Join: The process of connecting a Linux server to a domain. 
+2. php: open-source, free, scripting language for a server. Used to develop web pages. 
+3. 
 
-# Lab Steps for Apache
+
+
+
+# Lab Steps for Apache lab
 1. Sign in as champuser
 2. Add a user: sudo adduser username
 3. Set a password for the user: sudo adduser username
