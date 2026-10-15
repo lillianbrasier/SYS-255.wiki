@@ -4,9 +4,9 @@
 3. **httpd:** runs on a web server and can process HTTP/HTTPS requests.
 
 # **Steps for deliverable 8 & 9**
-1. Linux Domain Join steps: 23-24
-2. Apache installation steps: 15-18
-3. Firewall configuration steps: 13-14
+1. **Linux Domain Join steps:** 23-24
+2. **Apache installation steps:** 15-18
+3. **Firewall configuration steps:** 13-14
 
 # **Lab Steps for Apache lab**
 1. Sign in as champuser
